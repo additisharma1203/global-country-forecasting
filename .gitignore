@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+artifacts/*.joblib
+artifacts/*.json
+data/processed/*.csv
+figures/*.png
+.DS_Store
